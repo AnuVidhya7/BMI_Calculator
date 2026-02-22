@@ -1,0 +1,2 @@
+const veg=[{name:"tomato",price:"$19",url:"https://images.pexels.com/photos/7223311/pexels-photo-7223311.jpeg"},{name:"ladies finger",price:"$12",url:"https://images.pexels.com/photos/5755069/pexels-photo-5755069.jpeg"},{name:"eggplant",price:"$15",url:"https://images.pexels.com/photos/35542721/pexels-photo-35542721.jpeg"}]
+export default veg;
